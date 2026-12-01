@@ -1,0 +1,1 @@
+The washing machine handles the family's dirtiest secrets, comes out cleaner than anyone, and is still called “just a machine.” Run `python3 main.py` to write the entry to `/output/entry.txt`, or to `$MAKEFUN_OUTPUT_DIR/entry.txt` if that variable is set.
